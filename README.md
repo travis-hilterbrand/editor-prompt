@@ -1,2 +1,3 @@
-# Body params example
-Monaco-based editor that allows json object editing
+# Prompt example
+
+Monaco-based editor that allows prompt editing
