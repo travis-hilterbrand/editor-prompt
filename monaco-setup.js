@@ -5,7 +5,7 @@ function highlightTools(editor, toolList) {
   if (!model) return;
 
   const regex = new RegExp(
-    `(?<![\w'-])(${toolList.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})(?![\w'-])`,
+    `(?<![\w-])(${toolList.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})(?![\w-])`,
     "g",
   );
 
