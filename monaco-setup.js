@@ -15,5 +15,6 @@ Call q2-show-account-transaction tool when user ask for account transactions.
     theme: "vs-dark",
     automaticLayout: true,
     minimap: { enabled: false },
+    wordWrap: "on",
   });
 });
