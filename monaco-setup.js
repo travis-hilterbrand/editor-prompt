@@ -10,10 +10,10 @@ function highlightTools(editor, toolList) {
   );
 
   for (let i = 1; i <= model.getLineCount(); i++) {
+    regex.lastIndex = 0;
     const line = model.getLineContent(i);
     let match;
     while ((match = regex.exec(line)) !== null) {
-      console.error("match", match);
       decorations.push({
         range: new monaco.Range(
           i,
@@ -27,7 +27,10 @@ function highlightTools(editor, toolList) {
       });
     }
   }
-  editor.deltaDecorations([], decorations);
+  highlightTools.decorationIds = editor.deltaDecorations(
+    highlightTools.decorationIds || [],
+    decorations,
+  );
 }
 
 // Register Monaco completion provider for tool names
